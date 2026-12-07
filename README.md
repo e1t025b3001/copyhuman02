@@ -4,7 +4,7 @@
 
 [![播放 UruhaBrain 介紹影片](docs/uruha-demo-preview.jpg)](https://e1t025b3001.github.io/copyhuman02/)
 
-[▶ 觀看 UruhaBrain 介紹影片（3 分 51 秒）](https://e1t025b3001.github.io/copyhuman02/)
+[▶ 觀看 UruhaBrain 介紹影片（3 分 51 秒）](https://e1t025b3001.github.io/copyhuman02/) · [下載原始 MP4](https://raw.githubusercontent.com/e1t025b3001/copyhuman02/9ac1b8dedf90d2c50ad3b4b45b45f8be2272076e/uruha-demo-v2.2.mp4)
 
 
 本專案包含一個簡單的 Python 腳本與原始推文檔案。以下說明如何把此資料夾變成可以推到 GitHub 的儲存庫。
